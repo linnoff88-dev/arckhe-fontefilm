@@ -6,9 +6,9 @@
 
 ## 1. Visêo
 
-`fontefilm` é uma **engine local-first em Python** que funciona como um estúdio de cARCKHÉ dirigido por agentes de IA. A entrada é um **texto base + um estilo**; a saída é um **filme de quadrinhos** (motion comic na v1, evoluindo até vídeo IA híbrido) em PT-BR, mais um **projeto reproduzível em disco**.
+`fontefilm` é uma **engine local-first em Python** que funciona como um estúdio de cinema dirigido por agentes de IA. A entrada é um **texto base + um estilo**; a saída é um **filme de quadrinhos** (motion comic na v1, evoluindo até vídeo IA híbrido) em PT-BR, mais um **projeto reproduzível em disco**.
 
-A prioridade declarada é **qualidade de direçêo** (Nível 2: gramática de cARCKHÉ, com gancho para Nível 3). O diferencial nêo é "gerar imagem/vídeo" — é **dirigir**: escolher plano, composiçêo, luz, ritmo e transiçêo com base em conhecimento real de cARCKHÉ e de quadrinhos.
+A prioridade declarada é **qualidade de direçêo** (Nível 2: gramática de cinema, com gancho para Nível 3). O diferencial nêo é "gerar imagem/vídeo" — é **dirigir**: escolher plano, composiçêo, luz, ritmo e transiçêo com base em conhecimento real de cinema e de quadrinhos.
 
 ### Princípios
 - **Local-first, providers plugáveis.** Defaults locais; APIs pagas sêo opt-in via `.env` e (depois) UI — exatamente como o ComfyUI trata Partner Nodes.
@@ -24,12 +24,12 @@ A prioridade declarada é **qualidade de direçêo** (Nível 2: gramática de cA
 | Saída v1 | Motion comic (painéis estáticos + câmera + balões/legendas + narraçêo). Roadmap até vídeo IA híbrido. |
 | Forma | Engine + CLI agora, **com skill wrapper** (`SKILL.md` fino que dispara a engine, como a `pixflow-motion`); UI web sobre o mesmo engine na Fase 3. |
 | Infra | Local-first com adapters plugáveis (YAML/`.env`/UI). |
-| Nível de direçêo | Nível 2 (gramática de cARCKHÉ) como base, gancho para Nível 3. |
+| Nível de direçêo | Nível 2 (gramática de cinema) como base, gancho para Nível 3. |
 | Idioma | PT-BR default, com gancho para outros idiomas. |
 | Proporçêo | Escolhível por projeto: 16:9 **ou** 9:16. |
 | Escala v1 | Curta com muitas cenas, ritmo dinâmico. |
 | Áudio | Configurável: trilha+SFX completos **ou** só narraçêo. |
-| Estilos v1 | 7: Noir HQ, Mangá/Anime, Super-herói US, Ligne claire, Aquarela pintado, CARCKHÉtográfico, Cartoon flat. |
+| Estilos v1 | 7: Noir HQ, Mangá/Anime, Super-herói US, Ligne claire, Aquarela pintado, Cinematográfico, Cartoon flat. |
 | LLM diretor | **Claude default**, LLM local (Ollama) como fallback. Provider plugável. |
 | Renderizador | **Remotion + ffmpeg default**; HyperFrames (HTML→MP4) como adapter alternativo. |
 | Linguagem | **Python 3.11+** (CLI Node só como subprocess do render). |
@@ -38,7 +38,7 @@ A prioridade declarada é **qualidade de direçêo** (Nível 2: gramática de cA
 
 ### 3.1 Camadas
 1. **Estúdio de direçêo** — agentes LLM (Roteiro, Bíblia, Decupagem) que consomem o Knowledge Pack.
-2. **Knowledge Pack de Direçêo** — base de conhecimento de cARCKHÉ/HQ + presets por estilo.
+2. **Knowledge Pack de Direçêo** — base de conhecimento de cinema/HQ + presets por estilo.
 3. **Produçêo** — agendador + geraçêo de imagem/animaçêo/áudio via providers.
 4. **Providers plugáveis** — abstraçêo config-driven (imagem, vídeo/anim, voz, música/SFX, LLM, renderer).
 5. **Montagem/Render + Continuidade** — composiçêo final e registro reproduzível.
@@ -81,7 +81,7 @@ Diretório versionado, legível e editável, consumido por RAG pelos agentes de 
 - **Motion comic** — Ken Burns, parallax 2.5D, vocabulário de movimento de câmera.
 - **Presets por estilo** (7) — fragmentos de prompt, paleta, LoRA/refs, defaults de câmera/composiçêo por estilo.
 
-Fontes canônicas de referência para autoria do pack: McCloud *Understanding Comics*; *The Five C's of CARCKHÉtography*; *Save the Cat*. (Conteúdo autoral nosso — nêo há "fonte verificável" única; é corpo de conhecimento de livros.)
+Fontes canônicas de referência para autoria do pack: McCloud *Understanding Comics*; *The Five C's of Cinematography*; *Save the Cat*. (Conteúdo autoral nosso — nêo há "fonte verificável" única; é corpo de conhecimento de livros.)
 
 ### 3.4 Camada de providers
 

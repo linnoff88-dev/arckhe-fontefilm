@@ -2,7 +2,7 @@
 
 # fontefilm
 
-**Um diretor de carckhe de IA que transforma texto em filme de quadrinhos — rodando na sua máquina.**
+**Um diretor de cinema de IA que transforma texto em filme de quadrinhos — rodando na sua máquina.**
 
 🌐 **Site / guia de uso:** https://linnoff88-dev.github.io/arckhe-fontefilm/
 
@@ -27,7 +27,7 @@ texto + estilo
 ## Princípios
 
 - **Local-first.** Roda na sua máquina com modelos locais (flux2-klein para imagem, arckhevox para voz). APIs pagas (Kling, Runway, Nano Banana) são **opcionais**, ligadas por `.env` / UI.
-- **Direção dirigida por conhecimento.** Um *Knowledge Pack* versionado (gramática de carckhe + teoria de HQ) alimenta os agentes de direção via RAG.
+- **Direção dirigida por conhecimento.** Um *Knowledge Pack* versionado (gramática de cinema + teoria de HQ) alimenta os agentes de direção via RAG.
 - **Uma engine, várias portas.** A lógica vive numa engine Python; você aciona por **CLI**, por uma **skill** conversacional (wrapper fino, no padrão `pixflow-motion`) e, na Fase 3, por **UI web** no portal `https://linnoff88-dev.github.io/arckhe-fontefilm`.
 - **Projeto reproduzível.** Cada decisão (plano, seed, prompt, provider) fica em arquivos legíveis em disco.
 
