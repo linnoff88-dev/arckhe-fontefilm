@@ -28,7 +28,7 @@ texto + estilo
 
 - **Local-first.** Roda na sua máquina com modelos locais (flux2-klein para imagem, arckhevox para voz). APIs pagas (Kling, Runway, Nano Banana) são **opcionais**, ligadas por `.env` / UI.
 - **Direção dirigida por conhecimento.** Um *Knowledge Pack* versionado (gramática de cinema + teoria de HQ) alimenta os agentes de direção via RAG.
-- **Uma engine, várias portas.** A lógica vive numa engine Python; você aciona por **CLI**, por uma **skill** conversacional (wrapper fino, no padrão `pixflow-motion`) e, na Fase 3, por **UI web** no portal `https://linnoff88-dev.github.io/arckhe-fontefilm`.
+- **Uma engine, várias portas.** A lógica vive numa engine Python; você aciona por **CLI**, por uma **skill** conversacional (wrapper fino, no padrão `pixflow-motion`) e, na Fase 3, por **UI web** no portal `https://linnoff88-dev.github.io/arckhe-fontefilm/.
 - **Projeto reproduzível.** Cada decisão (plano, seed, prompt, provider) fica em arquivos legíveis em disco.
 
 ## Fases
@@ -38,7 +38,7 @@ texto + estilo
 | **v1 (Fase 0)** | Motion comic completo: painéis estáticos + câmera + narração. CLI. PT-BR, 16:9 ou 9:16. |
 | Fase 1 | Animação leve (LivePortrait / parallax), música/SFX, consistência avançada de personagem. |
 | Fase 2 | Vídeo IA híbrido (LTX/Wan local; Kling/Runway API), agendador paralelo (DAG/CPM). |
-| Fase 3 | UI web no portal `https://linnoff88-dev.github.io/arckhe-fontefilm` sobre o mesmo engine. |
+| Fase 3 | UI web no portal `https://linnoff88-dev.github.io/arckhe-fontefilm/ sobre o mesmo engine. |
 
 ## Estado atual
 
