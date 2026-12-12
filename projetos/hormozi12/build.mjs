@@ -92,7 +92,7 @@ y.push("  resolution: 1920x1080");
 y.push("  fps: 30");
 y.push("  filename: hormozi12.mp4");
 y.push("defaults:");
-y.push("  look: cARCKHÉ-dramatico");
+y.push("  look: cinema-dramatico");
 y.push("  transition_out: { type: crossfade, duration: 0.5 }");
 y.push("audio:");
 y.push("  track: audio/narration.wav");
